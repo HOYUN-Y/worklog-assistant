@@ -4,8 +4,32 @@
 
 ## 설치
 
+### AI 에이전트에게 시키기 (권장)
+
+새 컴퓨터에서 Claude Code 등에 아래를 그대로 붙여넣는다. `<>` 두 군데만 채운다.
+
+```
+https://github.com/HOYUN-Y/worklog-assistant 클론하고
+./install.sh <지식폴더 경로> 실행해줘.
+그다음 memory/INDEX.md 의 1번(나·환경)과 3번(명명규칙) 섹션을 채워줘.
+이 창고는 <무엇>을 담을 거야.
+```
+
+마지막 줄이 핵심이다. `install.sh`는 **빈 틀만** 깔아준다. 실제 값은
+에이전트가 그 내용을 듣고 채울 때 생긴다.
+
+2번(자료 지도)과 4번(질문 가이드)은 **지금 채우지 않는다.** 새 폴더에는
+지도로 그릴 게 없다. 파일이 30~50개 쌓인 뒤에 이렇게 시킨다:
+
+```
+<지식폴더>를 훑어서 memory/INDEX.md 의 2번(자료 지도)과
+4번(질문 가이드)을 실제 폴더 구조에 맞게 채워줘.
+```
+
+### 직접 하기
+
 ```bash
-git clone <이 저장소> && cd worklog-assistant
+git clone https://github.com/HOYUN-Y/worklog-assistant && cd worklog-assistant
 ./install.sh ~/Documents/내창고
 ```
 
